@@ -1,0 +1,41 @@
+@keyframes sprite-deform {
+  0% {
+    background-position-x: 0;
+  }
+
+  10% {
+    background-position-x: -1700px;
+  }
+
+  20% {
+    background-position-x: -3200px;
+  }
+
+  30% {
+    background-position-x: -4800px;
+  }
+
+  40% {
+    background-position-x: -6500px;
+  }
+
+  50% {
+    background-position-x: -4800px;
+  }
+
+  60% {
+    background-position-x: -3200px;
+  }
+
+  70% {
+    background-position-x: -1700px;
+  }
+
+  80% {
+    background-position-x: 0;
+  }
+}
+
+.sprite {
+  animation: sprite-deform 5s infinite steps(1);
+}
