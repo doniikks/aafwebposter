@@ -1,0 +1,59 @@
+/* планшет */
+@media screen and (max-width: 1200px) {
+.noise { width: 100.00%; height: 65.07vw; }
+.lines { width: 100.00%; }
+.lines_row { font-size: 7.74vw; line-height: 7.77vw; }
+.marquee_1 { height: 19.18vw; font-size: 19.08vw; line-height: 19.18vw; }
+.marquee_2 { height: 18.84vw; font-size: 18.59vw; line-height: 18.84vw; }
+.collage { height: 377.74vw; }
+.report { right: 2.05%; top: 57.88vw; font-size: 17.31vw; line-height: 14.38vw; }
+.sign { font-size: 4.60vw; }
+.eye_1 { display: block; left: -2.74%; top: 2.02vw; width: 29.45%; height: 27.19vw; transform: rotate(111deg); }
+.eye_2 { display: block; left: 30.27%; top: 8.60vw; width: 28.01%; height: 25.87vw; transform: rotate(-117deg); }
+.eye_3 { display: block; left: 61.92%; top: 2.23vw; width: 24.18%; height: 22.32vw; transform: rotate(174deg); }
+.eye_4 { display: block; left: 13.12%; top: 31.10vw; width: 21.58%; height: 19.92vw; transform: rotate(30deg); }
+.eye_5 { display: block; left: 44.08%; top: 43.46vw; width: 10.24%; height: 9.45vw; transform: rotate(126deg); }
+.eye_6 { display: block; left: 79.93%; top: 21.71vw; width: 14.38%; height: 13.28vw; transform: rotate(138deg); }
+.eye_7 { display: block; left: 69.86%; top: 33.32vw; width: 27.09%; height: 25.01vw; transform: rotate(-111deg); }
+.tape_stop { display: block; left: 4.79%; top: 90.75vw; width: 31.85%; }
+.tape_no { display: block; left: 8.22%; top: 108.22vw; width: 85.62%; }
+.tape_nonsense { display: block; left: 3.42%; top: 198.97vw; width: 91.44%; }
+.tape_art { display: block; left: 6.16%; top: 153.08vw; width: 40.07%; }
+.tape_room { display: block; left: 47.60%; top: 240.07vw; width: 44.18%; }
+.tape_for { display: block; left: 47.60%; top: 266.10vw; width: 42.12%; }
+.tape_see { display: none; }
+.tape_it { display: none; }
+.framedavinci { left: 51.37%; top: 152.05vw; width: 38.36%; }
+.framevangogh { left: 1.37%; top: 239.73vw; width: 43.15%; }
+.time { left: 5.82%; top: 293.84vw; width: 87.67%; height: 87.67vw; }
+}
+
+/* телефон */
+@media screen and (max-width: 600px) {
+.noise { width: 100.00%; height: 111.24vw; }
+.lines { width: 100.00%; }
+.lines_row { font-size: 7.87vw; line-height: 7.98vw; }
+.marquee_1 { height: 8.99vw; font-size: 9.63vw; line-height: 8.99vw; }
+.marquee_2 { height: 7.49vw; font-size: 8.56vw; line-height: 7.49vw; }
+.collage { height: 400.75vw; }
+.report { right: 1.87%; top: 74.16vw; font-size: 17.15vw; line-height: 15.36vw; }
+.sign { font-size: 4.57vw; }
+.eye_1 { display: block; left: 3.18%; top: 4.19vw; width: 30.67%; height: 28.32vw; transform: rotate(108deg); }
+.eye_2 { display: block; left: 31.61%; top: 8.65vw; width: 35.92%; height: 33.16vw; transform: rotate(-120deg); }
+.eye_3 { display: block; left: 9.85%; top: 42.70vw; width: 33.63%; height: 31.05vw; transform: rotate(30deg); }
+.eye_4 { display: block; left: 52.40%; top: 47.75vw; width: 10.34%; height: 9.54vw; transform: rotate(126deg); }
+.eye_5 { display: none; }
+.eye_6 { display: none; }
+.eye_7 { display: none; }
+.tape_stop { display: block; left: 2.25%; top: 107.49vw; width: 35.21%; }
+.tape_no { display: block; left: 5.24%; top: 126.59vw; width: 90.64%; }
+.tape_nonsense { display: block; left: 7.49%; top: 231.84vw; width: 86.14%; }
+.tape_art { display: block; left: 1.50%; top: 173.78vw; width: 48.69%; }
+.tape_room { display: block; left: 49.44%; top: 267.79vw; width: 46.07%; }
+.tape_for { display: block; left: 50.56%; top: 293.26vw; width: 39.33%; }
+.tape_see { display: none; }
+.tape_it { display: none; }
+.framedavinci { left: 53.18%; top: 175.28vw; width: 43.45%; }
+.framevangogh { left: 5.99%; top: 269.66vw; width: 42.70%; }
+.time { left: 7.12%; top: 319.48vw; width: 84.64%; height: 84.64vw; }
+}

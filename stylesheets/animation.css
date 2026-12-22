@@ -1,41 +1,81 @@
-@keyframes sprite-deform {
+.noise_front {
+  transition: opacity 0.6s ease;
+}
+.noise:hover .noise_front {
+  opacity: 0;
+}
+
+.lines_row {
+  transition: color 0.3s ease;
+}
+.lines_row:hover {
+  color: #d9de2e;
+  -webkit-text-stroke-color: #d9de2e;
+}
+
+.marquee_row {
+  animation: marquee 14s linear infinite;
+}
+.marquee_1:hover .marquee_row {
+  animation-play-state: paused;
+}
+@keyframes marquee {
   0% {
-    background-position-x: 0;
+    transform: translateX(0);
   }
-
-  10% {
-    background-position-x: -1700px;
-  }
-
-  20% {
-    background-position-x: -3200px;
-  }
-
-  30% {
-    background-position-x: -4800px;
-  }
-
-  40% {
-    background-position-x: -6500px;
-  }
-
-  50% {
-    background-position-x: -4800px;
-  }
-
-  60% {
-    background-position-x: -3200px;
-  }
-
-  70% {
-    background-position-x: -1700px;
-  }
-
-  80% {
-    background-position-x: 0;
+  100% {
+    transform: translateX(-50%);
   }
 }
 
-.sprite {
-  animation: sprite-deform 5s infinite steps(1);
+.eye {
+  animation: blink 2s steps(9) infinite;
+}
+.eye_2 {
+  animation-delay: 0.3s;
+}
+.eye_3 {
+  animation-delay: 0.7s;
+}
+.eye_4 {
+  animation-delay: 0.5s;
+}
+.eye_5 {
+  animation-delay: 0.9s;
+}
+.eye_6 {
+  animation-delay: 0.2s;
+}
+.eye_7 {
+  animation-delay: 5s;
+}
+@keyframes blink {
+  0% {
+    background-position-x: 0;
+  }
+  100% {
+    background-position-x: 112.5%;
+  }
+}
+
+.tape img {
+  transition: opacity 0.3s ease;
+}
+.tape:hover .tape_red {
+  opacity: 1;
+}
+.tape:hover .tape_white {
+  opacity: 0;
+}
+
+.time {
+  animation: crumple 1.2s steps(5) infinite alternate;
+}
+@keyframes crumple {
+  0% {
+    background-position-x: 0;
+  }
+  100% {
+    background-position-x: 125%;
+  }
 }
